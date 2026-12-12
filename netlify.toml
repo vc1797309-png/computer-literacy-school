@@ -1,0 +1,15 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+command = "pnpm --filter @workspace/computer-literacy-school run build"
+publish = "dist/public"
+
+[build.environment]
+PORT = "23724"
+BASE_PATH = "/"
+VITE_PUBLIC_SITE_URL = "https://ponyatny-computer.netlify.app"
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200

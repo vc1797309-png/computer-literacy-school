@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://woodcraft-academy--VladislavB5.replit.app/computer-literacy-school/sitemap.xml

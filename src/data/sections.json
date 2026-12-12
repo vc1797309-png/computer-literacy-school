@@ -1,0 +1,19 @@
+[
+  {"id":"computer","number":"01","title":"Железо: части компьютера","description":"Разберёмся, что находится внутри компьютера и как выбрать устройство для учёбы, работы или игр.","icon":"monitor","category":"basic","accent":"#d7e5dc"},
+  {"id":"windows","number":"02","title":"Установка ОС и программ","description":"Установка Windows, первая настройка, драйверы и спокойный план резервного копирования.","icon":"download","category":"basic","accent":"#e6e0d1"},
+  {"id":"internet","number":"03","title":"Сети и интернет","description":"Понятно о роутерах, адресах, общей печати, облаке и умных устройствах.","icon":"wifi","category":"basic","accent":"#dce7e9"},
+  {"id":"safety","number":"04","title":"Безопасность","description":"Пароли, подтверждение входа и способы распознать сомнительное сообщение.","icon":"shield-check","category":"basic","accent":"#f0e2d6"},
+  {"id":"coding","number":"05","title":"Азы программирования","description":"Из чего состоят программы, чем отличаются языки и как написать первую строку кода.","icon":"code","category":"programming","accent":"#e5e2d5"},
+  {"id":"help","number":"06","title":"Диагностика","description":"Проверим простые и безопасные вещи, прежде чем звать мастера.","icon":"wrench","category":"basic","accent":"#dce8df"},
+  {"id":"web-development","number":"07","title":"Веб-разработка","description":"Как устроены сайты, из чего состоит страница и как пройти путь от идеи до публикации.","icon":"globe","category":"programming","accent":"#e3ebe2"},
+  {"id":"interfaces","number":"08","title":"Интерфейсы UI/UX","description":"Почему одним сайтом удобно пользоваться, а в другом трудно найти нужную кнопку.","icon":"layout","category":"programming","accent":"#e4eaf0"},
+  {"id":"programming-foundations","number":"09","title":"Основы программирования","description":"Учимся разбивать задачи на шаги, выбирать структуры данных и проверять результат.","icon":"code","category":"programming","accent":"#ede7dc"},
+  {"id":"command-line-git","number":"10","title":"Командная строка и Git","description":"Папки, первые команды, история изменений и совместная работа над кодом.","icon":"terminal","category":"programming","accent":"#e5e7eb"},
+  {"id":"linux-networks","number":"11","title":"Linux и сети","description":"Операционная система Linux, сетевые адреса и путь данных через интернет.","icon":"router","category":"advanced","accent":"#e2ebef"},
+  {"id":"data-analytics","number":"12","title":"Данные и аналитика","description":"Таблицы, статистика, языковые модели и инструменты для осмысленных решений.","icon":"chart","category":"advanced","accent":"#e7ecdf"},
+  {"id":"cybersecurity","number":"13","title":"Кибербезопасность","description":"Как защищать данные, что делают шифры и почему проверять системы можно только с разрешения.","icon":"lock","category":"advanced","accent":"#efe4dd"},
+  {"id":"mobile-game-development","number":"14","title":"Мобильная и игровая разработка","description":"Как создают приложения для телефона и из каких частей складывается игра.","icon":"smartphone","category":"programming","accent":"#e7e4ef"},
+  {"id":"low-level-programming","number":"15","title":"Низкоуровневое программирование","description":"Как инструкции программы постепенно превращаются в команды для процессора.","icon":"cpu","category":"advanced","accent":"#e8e8e2"},
+  {"id":"it-career","number":"16","title":"Карьера в IT","description":"Чем отличаются роли в командах и как выбрать направление для первых шагов.","icon":"briefcase","category":"career-marketing","accent":"#f0eadc"},
+  {"id":"internet-marketing","number":"17","title":"Маркетинг в интернете","description":"Как находить аудиторию, проверять идеи и продвигать проекты без манипуляций.","icon":"megaphone","category":"career-marketing","accent":"#e3e9e8"}
+]
