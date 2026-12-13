@@ -6,6 +6,7 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { dictionary } from "@/data/dictionary";
 import { findSectionByRouteSlug, articleHref } from "@/data/catalog";
 import { updatePageMeta } from "@/lib/seo";
+import { pluralizeRu } from "@/lib/russian";
 
 function normalize(value: string) {
   return value.toLocaleLowerCase("ru").replaceAll("ё", "е").normalize("NFC").trim();
@@ -106,7 +107,7 @@ export default function SectionPage() {
             </ContentSection>
 
             {relatedTerms.length > 0 && (
-              <ContentSection eyebrow="// словарь" title="Родственные термины" count={`${relatedTerms.length} слов`}>
+              <ContentSection eyebrow="// словарь" title="Родственные термины" count={pluralizeRu(relatedTerms.length, "слово", "слова", "слов")}>
                 <div className="refui-related-terms">
                   {relatedTerms.map((entry) => (
                     <Link key={entry.term} href={`/slovar?q=${encodeURIComponent(entry.term)}`} data-testid={`section-related-term-${entry.term}`}>

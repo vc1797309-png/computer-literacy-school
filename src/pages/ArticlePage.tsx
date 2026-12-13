@@ -9,6 +9,7 @@ import { ArticleQuiz } from '../components/gamification-ui/ArticleQuiz';
 import { useLearningProgress } from '../components/gamification-ui/ProgressStore';
 import { SiteLayout } from '../components/SiteLayout';
 import { updatePageMeta } from '../lib/seo';
+import { pluralizeRu } from '../lib/russian';
 import { articleHref, findArticleByRouteSlug, referenceArticles, referenceSections, sectionHref } from '../data/catalog';
 import { createArticleQuiz } from '../data/article-quizzes';
 import { dictionary } from '../data/dictionary';
@@ -328,7 +329,7 @@ export default function ArticlePage() {
             </ContentSection>
           )}
           {relatedTerms.length > 0 && (
-            <ContentSection eyebrow="// словарь" title="Термины из статьи" count={`${relatedTerms.length} слов`}>
+            <ContentSection eyebrow="// словарь" title="Термины из статьи" count={pluralizeRu(relatedTerms.length, "слово", "слова", "слов")}>
               <div className="refui-related-terms">
                 {relatedTerms.map((entry) => (
                   <Link href={`/slovar?q=${encodeURIComponent(entry.term)}`} key={entry.term} data-testid={`article-related-term-${entry.term}`}>
