@@ -43,11 +43,19 @@ function formatTitle(title: string) {
         : /как |настроить|подключить|установить/i.test(plainTitle)
           ? " — инструкция"
       : " — простое объяснение";
-  if (plainTitle.length + suffix.length > 60) {
-    return trimAtWord(`${plainTitle}${addition}`, 60);
-  }
-  if (plainTitle.length + suffix.length >= 50) return `${plainTitle}${suffix}`;
-  return `${trimAtWord(`${plainTitle}${addition}`, 60 - suffix.length)}${suffix}`;
+  const candidates = [
+    `${plainTitle}${addition}${suffix}`,
+    `${plainTitle}${addition}`,
+    `${plainTitle} — разбор${suffix}`,
+    `${plainTitle} — разбор`,
+    `${plainTitle} — объяснение${suffix}`,
+    `${plainTitle} — объяснение`,
+    `${plainTitle}${suffix}`,
+    plainTitle,
+  ];
+  return candidates.find(candidate => candidate.length >= 50 && candidate.length <= 60)
+    ?? candidates.find(candidate => candidate.length <= 60)
+    ?? trimAtWord(plainTitle, 60);
 }
 
 function formatDescription(description: string) {
